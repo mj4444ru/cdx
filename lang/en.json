@@ -1,0 +1,28 @@
+{
+  "error_too_many_args": "Error: too many arguments. Usage: cdx [root-path]\nRun 'cdx --help' for more information.",
+  "error_not_a_directory": "Error: '{root}' is not a directory.",
+  "error_no_root": "To get started, run:  cdx <root-path>\n  Example:            cdx ~/Projects",
+  "help": [
+    "cdx — interactive TUI directory picker",
+    "",
+    "USAGE:",
+    "  cdx [root-path]",
+    "  cdx --help",
+    "",
+    "ARGUMENTS:",
+    "  <root-path>        Root directory to search. Saved to ~/.config/cdx/cdx.ini",
+    "                     and reused automatically on subsequent runs.",
+    "  --help, -h, help   Show this help message.",
+    "",
+    "TUI CONTROLS:",
+    "  Type             Filter by directory name",
+    "  ↑ / ↓           Move through the list",
+    "  → / Tab          Browse into directory",
+    "  ← / Backspace    Go back",
+    "  Enter            Change to selected directory",
+    "  Esc              Quit without changing directory",
+    "",
+    "CONFIGURATION:",
+    "  Settings are stored in ~/.config/cdx/cdx.ini (root-path key)."
+  ]
+}
